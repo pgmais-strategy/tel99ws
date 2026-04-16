@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carregando...</title>
+    
+    <meta http-equiv="cache-control" content="no-cache">
+    <meta http-equiv="pragma" content="no-cache">
+    <meta http-equiv="expires" content="0">
+
+    <style>
+        body {
+            background-color: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+
+<script>
+    const telLink = "tel:40044885";
+
+    // Tenta abrir o discador imediatamente
+    window.location.href = telLink;
+
+    // Tentativa secundária caso o navegador bloqueie a primeira execução imediata
+    window.onload = function() {
+        setTimeout(() => {
+            window.location.href = telLink;
+        }, 100);
+    };
+</script>
+
+</body>
+</html>
